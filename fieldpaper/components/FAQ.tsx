@@ -4,24 +4,24 @@ import { useState } from "react";
 
 const faqs = [
   {
-    q: "Do I need to learn any templates or formats?",
-    a: "No. Just describe the job the way you'd explain it to someone. FieldPaper understands trade shorthand, partial info, and messy notes. The AI figures out the rest.",
+    q: "What commission structures does it support?",
+    a: "FieldPaper supports flat rate, tiered (e.g. 8% up to $50k, 10% above), gross profit-based, and custom per-rep structures. You set your rules once and they apply automatically every pay period.",
   },
   {
-    q: "What if the AI gets something wrong?",
-    a: "Before the PDF is generated, you see the document in an editable preview. You can adjust any line item, price, or detail before downloading or sending.",
+    q: "Can my reps see their own commission breakdown?",
+    a: "Yes. Each rep gets a clear, itemized statement showing every job, the rate applied, any splits, draws netted out, and the final amount due. They see exactly what you see — no more 'why did I get this number' conversations.",
   },
   {
-    q: "Is my business information secure?",
-    a: "Yes. Your business profile, rates, and job history are stored securely and never shared. We use industry-standard encryption and each account is completely isolated.",
+    q: "How do split commissions work?",
+    a: "You define the split when entering the job — setter/closer, referral, manager override, whatever your structure is. FieldPaper calculates each person's share and adds it to their individual statement automatically.",
   },
   {
-    q: "Can I use this on my phone at the job site?",
-    a: "Absolutely. FieldPaper is fully mobile-optimized. Pull it up in your browser, speak or type the job description, and have a PDF in your email before you leave the driveway.",
+    q: "Does it handle draws against commission?",
+    a: "Yes. Log any advance paid to a rep and FieldPaper automatically nets it out at the next payout. Full draw history is tracked so nothing gets missed or applied twice.",
   },
   {
-    q: "Does it work for my trade? I'm a [plumber/electrician/landscaper/etc.]",
-    a: "Yes. FieldPaper works for any home service trade. It understands trade-specific terminology for plumbing, electrical, HVAC, landscaping, cleaning, painting, roofing, and general contracting.",
+    q: "Does it integrate with our CRM or job management software?",
+    a: "We're building integrations with common construction CRMs. During early access, job entry is manual (takes about 30 seconds per job). Tell us what tools you use — your feedback directly shapes what we build next.",
   },
   {
     q: "What happens to my early access pricing when you launch?",

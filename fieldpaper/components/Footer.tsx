@@ -25,7 +25,7 @@ export default function Footer() {
 
           {/* Tagline */}
           <p className="text-sm text-slate-400 text-center">
-            You do the work. We do the paperwork.
+            Your reps close the deals. FieldPaper cuts the checks.
           </p>
 
           {/* Links */}

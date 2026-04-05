@@ -5,11 +5,11 @@ export default function Pricing() {
     <section className="bg-slate-50 py-20 px-4 sm:px-6">
       <div className="max-w-2xl mx-auto text-center">
         <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">
-          Simple pricing, built for solo operators
+          Simple pricing for growing construction teams
         </h2>
         <p className="text-lg text-slate-500 mb-10">
-          We&apos;re still in early access. Early users lock in our best rate —
-          forever.
+          We&apos;re still in early access. Get in now and lock in our best rate
+          — forever.
         </p>
 
         <div className="bg-white border-2 border-orange-200 rounded-2xl p-8 shadow-sm">
@@ -22,10 +22,12 @@ export default function Pricing() {
           </div>
           <ul className="text-left space-y-3 mb-8 text-sm">
             {[
-              "Unlimited estimates, invoices & contracts",
-              "PDF download + email to customer",
-              "Document history",
-              "Voice input",
+              "Unlimited reps and jobs",
+              "Automated commission calculations",
+              "Split commission support",
+              "Draw against commission tracking",
+              "Rep-facing commission statements",
+              "PDF export for payroll",
               "Lock in early-access pricing",
             ].map((item) => (
               <li key={item} className="flex items-center gap-3 text-slate-700">

@@ -1,9 +1,9 @@
 const steps = [
   {
     number: "01",
-    title: "Describe the job",
+    title: "Add your closed jobs",
     description:
-      "Type a quick summary or tap to record. Write it like you'd text someone — messy, abbreviated, shorthand. FieldPaper understands trade language.",
+      "Enter the jobs your reps closed each pay period — contract value, rep name, and job type. Takes seconds per job. No complicated imports required.",
     icon: (
       <svg
         className="w-6 h-6"
@@ -15,16 +15,16 @@ const steps = [
         <path
           strokeLinecap="round"
           strokeLinejoin="round"
-          d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"
+          d="M12 9v6m3-3H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z"
         />
       </svg>
     ),
   },
   {
     number: "02",
-    title: "AI builds the document",
+    title: "Set your commission structure",
     description:
-      "Our AI extracts every detail — line items, labor, parts, customer info, deposits — and formats it into a polished professional document.",
+      "Define your rates, tiers, splits, and draw schedules once. FieldPaper applies them automatically every pay period — no re-entering formulas.",
     icon: (
       <svg
         className="w-6 h-6"
@@ -36,16 +36,16 @@ const steps = [
         <path
           strokeLinecap="round"
           strokeLinejoin="round"
-          d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"
+          d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75"
         />
       </svg>
     ),
   },
   {
     number: "03",
-    title: "Send or download",
+    title: "Approve and pay",
     description:
-      "Review, tweak if needed, then download the PDF or email it straight to your customer. Done before you're back in the truck.",
+      "Review each rep's commission statement, approve with one click, and export to payroll. Every rep gets a clear breakdown — no more back-and-forth.",
     icon: (
       <svg
         className="w-6 h-6"
@@ -57,7 +57,7 @@ const steps = [
         <path
           strokeLinecap="round"
           strokeLinejoin="round"
-          d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"
+          d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
         />
       </svg>
     ),
@@ -70,17 +70,16 @@ export default function HowItWorks() {
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-14">
           <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">
-            From job site to sent invoice in three steps
+            Commissions done in three steps
           </h2>
           <p className="text-lg text-slate-500 max-w-xl mx-auto">
-            No training. No templates to fill in. Just describe what you did.
+            No spreadsheets. No manual formulas. No disputes at payday.
           </p>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8">
           {steps.map((step) => (
             <div key={step.number} className="relative">
-              {/* Step number line connector (desktop) */}
               <div className="flex items-start gap-4">
                 <div className="flex-shrink-0 w-12 h-12 bg-orange-50 border border-orange-100 rounded-xl flex items-center justify-center text-orange-500">
                   {step.icon}
