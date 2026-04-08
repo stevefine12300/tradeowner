@@ -1,3 +1,5 @@
+"use client";
+
 import TrialForm from "./TrialForm";
 
 const tiers = [
