@@ -16,25 +16,25 @@ export default function Footer() {
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"
+                  d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75"
                 />
               </svg>
             </div>
-            <span className="font-bold text-white">FieldPaper</span>
+            <span className="font-bold text-white">TradeOwner</span>
           </div>
 
           {/* Tagline */}
           <p className="text-sm text-slate-400 text-center">
-            Your reps close the deals. FieldPaper cuts the checks.
+            Stop renting customers. Start owning them.
           </p>
 
           {/* Links */}
           <div className="flex items-center gap-6 text-sm text-slate-400">
-            <a href="mailto:hello@fieldpaper.io" className="hover:text-white transition-colors">
+            <a href="mailto:hello@tradeowner.co.uk" className="hover:text-white transition-colors">
               Contact
             </a>
             <span>·</span>
-            <span className="text-slate-500">© 2026 FieldPaper</span>
+            <span className="text-slate-500">© 2026 TradeOwner</span>
           </div>
         </div>
       </div>

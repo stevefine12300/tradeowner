@@ -4,28 +4,32 @@ import { useState } from "react";
 
 const faqs = [
   {
-    q: "What commission structures does it support?",
-    a: "FieldPaper supports flat rate, tiered (e.g. 8% up to $50k, 10% above), gross profit-based, and custom per-rep structures. You set your rules once and they apply automatically every pay period.",
+    q: "How is TradeOwner different from Checkatrade or MyBuilder?",
+    a: "Checkatrade and MyBuilder sell you shared leads — the same enquiry goes to 3-5 other tradespeople and you race to the bottom on price. TradeOwner builds your own website that ranks on Google, so customers come directly to you. No sharing, no platform cut, no competing. You own every customer you win.",
   },
   {
-    q: "Can my reps see their own commission breakdown?",
-    a: "Yes. Each rep gets a clear, itemized statement showing every job, the rate applied, any splits, draws netted out, and the final amount due. They see exactly what you see — no more 'why did I get this number' conversations.",
+    q: "How long does it take to rank on Google?",
+    a: "Most customers see their first page-one rankings within 4–8 weeks. SEO isn't instant, but while you wait, the booking widget and review automation deliver value from day one. We set clear expectations during onboarding and show you weekly progress (impressions, clicks, ranking movements) so you always know it's working.",
   },
   {
-    q: "How do split commissions work?",
-    a: "You define the split when entering the job — setter/closer, referral, manager override, whatever your structure is. FieldPaper calculates each person's share and adds it to their individual statement automatically.",
+    q: "I'm not good with technology — will I be able to use this?",
+    a: "TradeOwner is built specifically for tradespeople, not tech people. We build the website for you based on your answers to a simple questionnaire. The dashboard is designed for checking on your phone between jobs — big buttons, minimal typing, WhatsApp-simple. And if you ever need help, we're on the phone.",
   },
   {
-    q: "Does it handle draws against commission?",
-    a: "Yes. Log any advance paid to a rep and FieldPaper automatically nets it out at the next payout. Full draw history is tracked so nothing gets missed or applied twice.",
+    q: "What if I already have a Wix or DIY website?",
+    a: "We'll replace it with something that actually ranks. Most DIY websites have no local SEO, no schema markup, and poor mobile performance — they look okay but Google ignores them. TradeOwner builds a site that's technically optimised from the start. Setup fee is £0 and you can bring your existing domain.",
   },
   {
-    q: "Does it integrate with our CRM or job management software?",
-    a: "We're building integrations with common construction CRMs. During early access, job entry is manual (takes about 30 seconds per job). Tell us what tools you use — your feedback directly shapes what we build next.",
+    q: "Does it work alongside Tradify, Powered Now, or ServiceM8?",
+    a: "Yes. TradeOwner is a marketing and customer acquisition system — it gets you customers. Tradify, Powered Now, and ServiceM8 help you manage jobs you already have. They complement each other perfectly. We're not trying to replace your job management tool.",
   },
   {
-    q: "What happens to my early access pricing when you launch?",
-    a: "Early access users lock in a discounted rate permanently. If you sign up during beta, you'll never pay the standard rate — that's our promise to early supporters.",
+    q: "What happens to my data if I cancel?",
+    a: "You take it all with you. We export your full customer list, job history, and communication records in a standard format whenever you ask — even if you're cancelling. Your customers are yours. That's the whole point.",
+  },
+  {
+    q: "Is there a contract or minimum term?",
+    a: "No contract, no minimum term. Month-to-month only. We believe if TradeOwner isn't filling your diary, you shouldn't pay for it. Our job is to earn your business every single month.",
   },
 ];
 

@@ -1,6 +1,6 @@
 "use client";
 
-import WaitlistForm from "./WaitlistForm";
+import TrialForm from "./TrialForm";
 
 export default function Hero() {
   return (
@@ -10,94 +10,114 @@ export default function Hero() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-orange-50 border border-orange-200 rounded-full text-xs font-medium text-orange-700 mb-6">
             <span className="w-1.5 h-1.5 bg-orange-500 rounded-full"></span>
-            Built for construction sales teams
+            The marketing system UK tradespeople trust
           </div>
 
           {/* Headline */}
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-slate-900 leading-tight tracking-tight mb-6">
-            Your reps close the deals.
+            Fill your diary without
             <br />
-            <span className="text-orange-500">FieldPaper cuts the checks.</span>
+            <span className="text-orange-500">paying for leads.</span>
           </h1>
 
           {/* Subheadline */}
           <p className="text-lg sm:text-xl text-slate-600 leading-relaxed mb-10 max-w-2xl">
-            Stop calculating commissions in spreadsheets. FieldPaper
-            automatically tracks, calculates, and exports commission payouts for
-            your construction sales team — accurate, transparent, and
-            dispute-free.
+            Stop renting customers from Checkatrade. TradeOwner gives you a
+            Google-ranking website, online booking, automated reviews, and
+            repeat-customer marketing — so every customer you win stays yours.
           </p>
 
-          {/* Waitlist form */}
-          <div id="waitlist" className="mb-12">
-            <WaitlistForm size="lg" />
+          {/* Trial form */}
+          <div id="trial" className="mb-12">
+            <TrialForm size="lg" />
             <p className="text-sm text-slate-400 mt-3">
-              Free during early access. No credit card required.
+              30-day free trial. No credit card required. Cancel anytime.
             </p>
           </div>
         </div>
 
         {/* Demo card */}
         <div className="mt-4 grid md:grid-cols-2 gap-4 max-w-4xl">
-          {/* Input */}
+          {/* Google ranking mock */}
           <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-2 h-2 bg-red-400 rounded-full"></div>
               <div className="w-2 h-2 bg-yellow-400 rounded-full"></div>
               <div className="w-2 h-2 bg-green-400 rounded-full"></div>
               <span className="ml-2 text-xs text-slate-400 font-mono">
-                Jobs this pay period
+                google.co.uk — plumber bristol
               </span>
             </div>
-            <div className="space-y-3 text-sm font-mono text-slate-600">
-              <p>Rep: Jake Morrison</p>
-              <p>Peterson re-roof — $18,500 @ 8%</p>
-              <p>Miller full replacement — $24,000 @ 8%</p>
-              <p>Gutters add-on — $3,200 @ 5%</p>
-              <p>Draw already paid: $1,000</p>
+            <div className="space-y-3">
+              <div className="bg-white border border-slate-200 rounded-lg p-3">
+                <div className="text-xs text-slate-400 mb-0.5">Ad · checkatrade.com</div>
+                <div className="text-sm text-slate-500 line-through">Find a Plumber in Bristol — Compare Quotes</div>
+              </div>
+              <div className="bg-white border-2 border-orange-300 rounded-lg p-3 shadow-sm">
+                <div className="flex items-center gap-1.5 mb-1">
+                  <span className="text-xs font-bold text-green-700 bg-green-50 px-1.5 py-0.5 rounded">#1</span>
+                  <span className="text-xs text-green-700">daves-plumbing.co.uk</span>
+                </div>
+                <div className="text-sm font-semibold text-blue-700">
+                  Dave&apos;s Plumbing Bristol | Emergency &amp; Boiler
+                </div>
+                <div className="text-xs text-slate-500 mt-0.5">
+                  Local, trusted plumber covering Bristol &amp; Bath. Boiler servicing, emergency callouts, bathroom installs. Book online today.
+                </div>
+                <div className="flex items-center gap-1 mt-1.5">
+                  <span className="text-yellow-400 text-xs">★★★★★</span>
+                  <span className="text-xs text-slate-500">4.9 · 84 reviews</span>
+                </div>
+              </div>
             </div>
           </div>
 
-          {/* Output */}
+          {/* Booking + stats */}
           <div className="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
             <div className="flex items-center justify-between mb-4">
               <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
-                Commission Statement
+                This week
               </span>
               <span className="text-xs px-2 py-0.5 bg-green-50 text-green-700 border border-green-200 rounded-full font-medium">
-                Auto-calculated
+                Live
               </span>
             </div>
-            <div className="mb-3 text-sm font-semibold text-slate-900">Jake Morrison — Apr 2026</div>
-            <div className="space-y-2 text-sm">
-              <div className="flex justify-between text-slate-700">
-                <span>Peterson re-roof</span>
-                <span>$1,480.00</span>
+            <div className="grid grid-cols-3 gap-3 mb-5">
+              <div className="text-center">
+                <div className="text-2xl font-bold text-slate-900">7</div>
+                <div className="text-xs text-slate-400 mt-0.5">New bookings</div>
               </div>
-              <div className="flex justify-between text-slate-700">
-                <span>Miller full replacement</span>
-                <span>$1,920.00</span>
+              <div className="text-center border-x border-slate-100">
+                <div className="text-2xl font-bold text-slate-900">4.9</div>
+                <div className="text-xs text-slate-400 mt-0.5">Google rating</div>
               </div>
-              <div className="flex justify-between text-slate-700">
-                <span>Gutters add-on</span>
-                <span>$160.00</span>
-              </div>
-              <div className="border-t border-slate-100 pt-2 flex justify-between text-slate-500 text-xs">
-                <span>Total earned</span>
-                <span>$3,560.00</span>
-              </div>
-              <div className="flex justify-between text-slate-500 text-xs">
-                <span>Draw paid</span>
-                <span className="text-orange-600">-$1,000.00</span>
-              </div>
-              <div className="border-t border-slate-200 pt-2 flex justify-between font-bold text-slate-900">
-                <span>Commission due</span>
-                <span>$2,560.00</span>
+              <div className="text-center">
+                <div className="text-2xl font-bold text-orange-500">#1</div>
+                <div className="text-xs text-slate-400 mt-0.5">Google rank</div>
               </div>
             </div>
-            <button className="mt-4 w-full py-2 bg-orange-500 text-white text-xs font-semibold rounded-lg hover:bg-orange-600 transition-colors">
-              Approve & Export
-            </button>
+            <div className="space-y-2 text-sm border-t border-slate-100 pt-4">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2">
+                  <div className="w-7 h-7 bg-slate-100 rounded-full flex items-center justify-center text-xs font-semibold text-slate-600">SH</div>
+                  <div>
+                    <div className="text-slate-800 font-medium text-xs">Sarah Harris</div>
+                    <div className="text-slate-400 text-xs">Boiler service · Tue 2pm</div>
+                  </div>
+                </div>
+                <span className="text-xs px-2 py-0.5 bg-orange-50 text-orange-700 rounded-full">New</span>
+              </div>
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2">
+                  <div className="w-7 h-7 bg-slate-100 rounded-full flex items-center justify-center text-xs font-semibold text-slate-600">MJ</div>
+                  <div>
+                    <div className="text-slate-800 font-medium text-xs">Mark Jenkins</div>
+                    <div className="text-slate-400 text-xs">Leak repair · Wed 10am</div>
+                  </div>
+                </div>
+                <span className="text-xs px-2 py-0.5 bg-green-50 text-green-700 rounded-full">Confirmed</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
